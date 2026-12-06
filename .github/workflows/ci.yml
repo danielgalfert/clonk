@@ -15,3 +15,6 @@ jobs:
 
       - name: Run tests
         run: uv run --locked --python 3.13 pytest
+
+      - name: Run format test
+        run: uv run ruff check --fix
