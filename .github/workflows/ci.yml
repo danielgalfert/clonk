@@ -13,8 +13,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 
+      - name: Type check with Pyright
+        run: uv run pyright
+
       - name: Run tests
         run: uv run --locked --python 3.13 pytest
 
-      - name: Run format test
-        run: uv run ruff check
+      - name: Run ruff check
+        run: uv run --locked ruff check
+
+      - name: Run ruff format
+        run: uv run --locked ruff format --check
