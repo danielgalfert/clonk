@@ -1,7 +1,6 @@
-from .main import sum
-
-
 def main() -> None:
-    print("Hello from clonk!")
+    print("Hey")
 
-    sum(1, 1)
+
+if __name__ == "__main__":
+    main()
